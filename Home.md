@@ -17,17 +17,16 @@ FNEP-Hansion，FNEP-Fox
 
 ## 3.第一步
 如果您正在开始使用Cullinan，请从以下主题开始：
-* 从头开始：[安装](https://repo.fnep-tech.com/Diamond/Cullinan/wiki/Culinan%25E5%2585%25A5%25E9%2597%25A8%25EF%25BC%259A%25E5%25AE%2589%25E8%25A3%2585Cullinan)
-* 教程：[第一个Cullinan应用程序](https://repo.fnep-tech.com/Diamond/Cullinan/wiki/Cullinan%25E5%2585%25A5%25E9%2597%25A8%25EF%25BC%259A%25E5%25BC%2580%25E5%258F%2591%25E6%2582%25A8%25E7%259A%2584%25E7%25AC%25AC%25E4%25B8%2580%25E4%25B8%25AACullinan%25E5%25BA%2594%25E7%2594%25A8%25E7%25A8%258B%25E5%25BA%258F)
+* 从头开始：[安装](https://github.com/fnep/Cullinan/wiki/Culinan%E5%85%A5%E9%97%A8%EF%BC%9A%E5%AE%89%E8%A3%85Cullinan)
+* 教程：[第一个Cullinan应用程序](https://github.com/fnep/Cullinan/wiki/Cullinan%E5%85%A5%E9%97%A8%EF%BC%9A%E5%BC%80%E5%8F%91%E6%82%A8%E7%9A%84%E7%AC%AC%E4%B8%80%E4%B8%AACullinan%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F)
 
 ## 4.使用Cullinan
 为了让您准备好真正开始使用Cullinan，我们有：
-* 开始实践：[代码结构](https://repo.fnep-tech.com/Diamond/Cullinan/wiki/Cullinan%25E7%259A%2584%25E4%25BD%25BF%25E7%2594%25A8%25EF%25BC%259A%25E6%259E%2584%25E5%25BB%25BA%25E4%25BD%25A0%25E7%259A%2584%25E4%25BB%25A3%25E7%25A0%2581) | [方法注入](https://repo.fnep-tech.com/Diamond/Cullinan/wiki/Cullinan%25E7%259A%2584%25E4%25BD%25BF%25E7%2594%25A8%25EF%25BC%259A%25E6%2596%25B9%25E6%25B3%2595%25E6%25B3%25A8%25E5%2585%25A5)
-* 运行您的代码：[IDE/命令行](https://repo.fnep-tech.com/Diamond/Cullinan/wiki/Cullinan%25E7%259A%2584%25E4%25BD%25BF%25E7%2594%25A8%25EF%25BC%259A%25E8%25BF%2590%25E8%25A1%258C%25E5%25BA%2594%25E7%2594%25A8%25E7%25A8%258B%25E5%25BA%258F)
+* 开始实践：[代码结构](https://github.com/fnep/Cullinan/wiki/Cullinan%E7%9A%84%E4%BD%BF%E7%94%A8%EF%BC%9A%E6%9E%84%E5%BB%BA%E4%BD%A0%E7%9A%84%E4%BB%A3%E7%A0%81)
+* 运行您的代码：[IDE/命令行](https://github.com/fnep/Cullinan/wiki/Cullinan%E7%9A%84%E4%BD%BF%E7%94%A8%EF%BC%9A%E8%BF%90%E8%A1%8C%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F)
 
 ## 5.了解Cullinan特性
 如需了解更多Cullinan特性，我们向您提供：
-* 核心特性：[application](https://repo.fnep-tech.com/Diamond/Cullinan/wiki/Cullinan%25E7%259A%2584%25E7%2589%25B9%25E6%2580%25A7%25EF%25BC%259AApplication) | [配置文件](https://repo.fnep-tech.com/Diamond/Cullinan/wiki/Cullinan%25E7%259A%2584%25E7%2589%25B9%25E6%2580%25A7%25EF%25BC%259AApplication)
-* Web应用程序：MVC（TODO）
-* 使用数据：[SQL](https://repo.fnep-tech.com/Diamond/Cullinan/wiki/Cullinan%E7%9A%84%E4%BD%BF%E7%94%A8%EF%BC%9ASQL%E7%AF%87) 
+* 核心特性：[application](https://github.com/fnep/Cullinan/wiki/Cullinan%E7%9A%84%E7%89%B9%E6%80%A7%EF%BC%9AApplication) | [配置文件](https://github.com/fnep/Cullinan/wiki/Cullinan%E7%9A%84%E7%89%B9%E6%80%A7%EF%BC%9AApplication)
+* 使用数据：[SQL](https://github.com/fnep/Cullinan/wiki/Cullinan%E7%9A%84%E4%BD%BF%E7%94%A8%EF%BC%9ASQL%E7%AF%87) 
 
