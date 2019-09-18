@@ -1,7 +1,8 @@
 # Cullinan参考指南
 
 ## 作者
-FNEP-Hansion，FNEP-Fox
+[<img src="https://avatars0.githubusercontent.com/u/48331167?s=460&v=4" width = "40" height = "40"/>](https://github.com/hansiondesu) &nbsp;
+[<img src="https://avatars0.githubusercontent.com/u/39507461?s=460&v=4" width = "40" height = "40"/>](https://github.com/FakeFox)
 
 版权所有©2019
 
