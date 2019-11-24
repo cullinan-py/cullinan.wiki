@@ -46,5 +46,5 @@ def main(){
 | DB_USERNAME     | ORM数据库用户名     | 例如`‘admin’`等，注：若应用不使用ORM则无需填写此项     |
 | DB_NAME     | ORM数据库名     | 例如`‘webdatabase’`等，注：若应用不使用ORM则无需填写此项     |
 | DB_PORT     | ORM数据库端口     | 例如`3306`等，注：若应用不使用ORM则无需填写此项     |
-| DB_CODING     | ORM数据库所用编码     | 例如`'utf-8'`等，注：若应用不使用ORM则无需填写此项     |
+| DB_CODING     | ORM数据库所用编码     | 例如`'utf8'`等，注：若应用不使用ORM则无需填写此项     |
 
