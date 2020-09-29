@@ -29,6 +29,6 @@ To prepare you to actually start using Cullinan, we have:
 
 ## 5.More Cullinan features
 For more Cullinan features, we provide you with:
-* Core feature：[application](https://github.com/orestu/Cullinan/wiki/Cullinan%E7%9A%84%E7%89%B9%E6%80%A7%EF%BC%9AApplication) | [ENV](https://github.com/orestu/Cullinan/wiki/Cullinan%E7%9A%84%E7%89%B9%E6%80%A7%EF%BC%9AApplication)
+* Core feature：[application](https://github.com/orestu/Cullinan/wiki/Cullinan-Wiki%EF%BC%9AApplication) | [ENV](https://github.com/orestu/Cullinan/wiki/Cullinan%E7%9A%84%E7%89%B9%E6%80%A7%EF%BC%9AApplication)
 * DataBase：[SQL](https://github.com/orestu/Cullinan/wiki/Cullinan%E7%9A%84%E4%BD%BF%E7%94%A8%EF%BC%9ASQL%E7%AF%87) 
 
