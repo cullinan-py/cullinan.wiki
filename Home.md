@@ -30,5 +30,5 @@ To prepare you to actually start using Cullinan, we have:
 ## 5.More Cullinan features
 For more Cullinan features, we provide you with:
 * Core feature：[application / ENV](https://github.com/orestu/Cullinan/wiki/Cullinan-Wiki%EF%BC%9AApplication) | [Method injection](https://github.com/orestu/Cullinan/wiki/Cullinan-Wiki%EF%BC%9AMethod-injection)
-* DataBase：[SQL](https://github.com/orestu/Cullinan/wiki/Cullinan%E7%9A%84%E4%BD%BF%E7%94%A8%EF%BC%9ASQL%E7%AF%87) 
+* DataBase：[SQL](https://github.com/orestu/Cullinan/wiki/Cullinan-Wiki%EF%BC%9Adatabase) 
 
