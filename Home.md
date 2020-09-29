@@ -7,7 +7,7 @@
 Copyright©2020
 
 
-# About Doc & Wiki
+# About Docs
 ## 1.About docs
 This document is used to help developers use Cullinan
 
