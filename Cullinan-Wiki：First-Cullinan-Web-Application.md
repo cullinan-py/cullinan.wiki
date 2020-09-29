@@ -85,6 +85,6 @@ hello world
 ```
 
 
-## 接下来应该读什么
-希望本节能为您提供一些Cullinan基础知识，并让您准备编写自己的应用程序。
-下一个是第三部分“使用 Cullinan”
+## Next
+Through this article, I hope to provide you with some basic knowledge of Cullinan and prepare you to write your own applications.
+Next is the third part "Using Cullinan"
