@@ -25,7 +25,6 @@ class TestWebsocket:
         print("copy：", message)
 
     def on_close(self):
-        # 在 WebSocket 连接关闭时调用
         print("WebSocket is close")
 
     def check_origin(self, origin):
