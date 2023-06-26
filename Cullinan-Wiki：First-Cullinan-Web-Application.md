@@ -23,6 +23,7 @@ from cullinan.controller import get_api
 from cullinan.service import Service, service
 
 
+@controller()
 class TestController(object):
     @get_api(url=r'/', service='TestService')
     def get_test(self, service):
