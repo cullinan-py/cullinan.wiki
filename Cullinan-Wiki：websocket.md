@@ -15,10 +15,13 @@ from cullinan.websocket import websocket
 class TestWebsocket:
 
     def open(self, params):
-        self.service['TestService'].test()
+        print("Params:", params)
+        resp = self.service['TestService'].test()
+        self.write_message(resp)
 
     def on_message(self, message):
         print("copy：", message)
+        self.write_message("123")
 
     def on_close(self):
         print("WebSocket is close")
