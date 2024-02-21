@@ -7,19 +7,15 @@ All the implementations of the TestWebsocket class will eventually be copied to 
 
 ```python
 from cullinan import application
-from cullinan.controller import get_api
 from cullinan.service import Service, service
+from cullinan.websocket import websocket
 
 
 @websocket(url='/{id}')
 class TestWebsocket:
-    class Test:
 
     def open(self, params):
         self.service['TestService'].test()
-
-    def ruaraura(self):
-        pass
 
     def on_message(self, message):
         print("copy：", message)
