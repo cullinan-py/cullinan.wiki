@@ -25,10 +25,9 @@ from cullinan.service import Service, service
 
 @controller()
 class TestController(object):
-    @get_api(url=r'/', service='TestService')
+    @get_api(url=r'/')
     def get_test(self, service):
-        service.test()
-        return service.response
+        return self.TestService.test()
 
 
 @service
