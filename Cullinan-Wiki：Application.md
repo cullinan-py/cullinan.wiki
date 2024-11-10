@@ -39,7 +39,8 @@ The Cullinan application can be configured by configuring the `.env` file in the
 
 | Field name | Desc | Value |
 | -------- | -------- | -------- |
-| SERVER_PORT     | Application proxy port     | Such as 80, 8011 and other legal port numbers     |
+| SERVER_PORT     | Application proxy port     | Such as 80, 8011 and other legal port numbers. Default 4080     |
+| DB_TYPE     | ORM database type     | For example, `‘mysql’`,`‘sqlite’`. Default `‘mysql’`. etc. Note: If the application does not use ORM, you do not need to fill in this item     |
 | DB_HOST     | ORM database address     | For example, `‘localhost’` etc. Note: If the application does not use ORM, you do not need to fill in this item     |
 | DB_PASSWORD     | ORM database user password     | For example, `‘admin123’` etc. Note: If the application does not use ORM, you do not need to fill in this item     |
 | DB_USERNAME     | ORM database user name     | For example, `‘admin’`, etc. Note: If the application does not use ORM, you do not need to fill in this field     |
